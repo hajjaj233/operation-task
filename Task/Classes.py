@@ -9,6 +9,7 @@ class operation :
         print(f"multi is {a * b}")
     
     def divide(self,a,b):
+        if b == 0 :     print("can not divide by Zero")
         print(f"divide is {a / b}")
     
 
