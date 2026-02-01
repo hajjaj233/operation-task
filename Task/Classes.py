@@ -11,7 +11,10 @@ class operation :
     def divide(self,a,b):
         if b == 0 :     print("can not divide by Zero")
         print(f"divide is {a / b}")
-    
+
+
+    def powerTwo(self,a):
+        print(f"power is {a * a}")
 
 
 
